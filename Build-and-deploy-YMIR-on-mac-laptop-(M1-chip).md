@@ -31,3 +31,5 @@ Current deploy script ymir.sh only supports Linux platform. For developers that 
 2. for label-free, which uses `mysql:5.7.22`, an alternative option is `mariadb:10.5.8`
 
 That's it, enjoy your journey!
+
+`docker-compose -f docker-compose.yml down && docker-compose -f docker-compose.yml up -d`
