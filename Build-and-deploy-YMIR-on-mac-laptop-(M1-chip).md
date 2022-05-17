@@ -15,8 +15,10 @@ Current YMIR repo deploy script ymir.sh only supports Linux platform. For develo
 
 ### Manually start docker-compose
 1. modify .env file
+
 `add IP address, set ANONYMOUS feedback, change SERVER_RUNTIME to runc.`
 2. modify docker-compose.yml
+
 `Remove clickhouse section in docker-compose.yml, as well as the clickhouse depends_on in backend section`
 
 ### Optional: start label tool
