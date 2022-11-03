@@ -1,6 +1,6 @@
 All the following commands are preceded by $ (which is also the Linux prompt under normal user), and $ does not need to be entered together when actually entering commands to the console.
 
-### 4.2.1 Preparing external data
+## 1 Preparing external data
 
 This system has the following requirements for external data.
 
@@ -52,7 +52,7 @@ This index.tsv can be used for the next data import step.
 
 Also, in the Annotations folder, each annotation has the same master file name as the image. The <name>xxx</name> attribute in it will be extracted as a predefined keyword to be used for data filtering in a later step.
 
-### 4.2.2 Create local repo and import data
+## 2 Create local repo and import data
 
 The command line of this system uses a similar approach to git for managing users' resources, where users create their own mir repository and do all the next tasks in this mir repo.
 
@@ -171,7 +171,7 @@ The user can also view summary information for any of the branches with the foll
 $ mir show --src-rev dataset-mining
 ```
 
-### 4.2.3 Merging and filtering
+## 3 Merging and filtering
 The training model requires a training set and a validation set. Synthesize the dataset-training and dataset-val into one with the following command.
 
 ```
@@ -195,7 +195,7 @@ $ mir filter --src-revs tr-va@merged \
              -p 'person;cat'
 ```
 
-### 4.2.4 Training the first model
+## 4 Training the first model
 First pull the training image and the mining image from dockerhub.
 
 ```
@@ -218,7 +218,7 @@ After the model training is finished, the system will output the model id, and t
 
 During the training of the model, the training mirror will generate several intermediate models, the names of these intermediate models will be displayed when the training is completed, and YMIR will eventually record the set of all intermediate models generated during this training.
 
-### 4.2.5 Mining
+## 5 Mining
 
 The above models are based on a small set of data. By mining, it is possible to get the most effective resources from a large data set for training the models in the next step.
 The user completes the mining process using the following command.
@@ -238,7 +238,7 @@ $ mir mining --src-revs dataset-mining@import \ # Imported mining branch
 
 * Note: If the `-add-prediction` parameter is added to mir mining, i.e., the inference results of the model can be generated in the result dataset at the same time.
 
-### 4.2.6 Markup
+## 6 Markup
 Now that the system has mined the 200 images that are most effective for model training, and these images are saved in branch mining, the next task is to export these resources to the annotators for annotation.
 The user can complete the export process with the following command.
 
@@ -264,7 +264,7 @@ $ mir import --index-file /tmp/ymir/export/export-0/index.tsv
              --dst-rev 'labeled-0@import' # Resulting branch and operation task name
 ```
 
-### 4.2.7 Merging
+## 7 Merging
 The branch labeled-0 in the workspace now contains 200 new training images mined, which can be merged with the original training set by the aforementioned merge: ``
 
 ```
@@ -273,7 +273,7 @@ $ mir merge --src-revs tr-va@filtered;tr:labeled-0@import \ # branch to be merge
             -s host # Policy: resolve conflicts based on the subject branch
 ðŸ˜'
 
-### 4.2.8 Training the second model
+## 8 Training the second model
 Now that the branch tr-va-1 contains the training and validation sets used in the previous training, as well as the new 200 training sets plus manual annotations derived later through data mining, a new model can be trained on this set with the following command.
 
 ```
