@@ -29,7 +29,7 @@ Hi, welcome to the YMIR model production platform, which promote algorithm techn
 
 The usage flow of YMIR system is generally divided into two categories, one is the meta-operation of the system, including data management, processing, analysis, labeling, and model training, diagnosis, deployment and other functions, the whole process is visualized and easy to operate. Other one is the iterative process provided by the system, which breaks down the key steps in model training and helps users fill in the data to support them in optimizing the model and obtaining the final training results. To learn more about iteration-related operations, please jump to [[#Model iteration]].
 
-We will talk about each step in detail next, and if you have any other questions, please email us at contact.viesc@gmail.com.
+We will talk about each step in detail next, and if you have any other questions, please email us at contact.viesc@gmail.com. If you need video guide, please click to view [YMIR operation video](https://www.bilibili.com/video/BV1zd4y1F7Q7/?p=2&share_source=copy_web&vd_source= 7d22570f189be398e4b573c51ee6b2da)
 
 ## Create Projects
 
