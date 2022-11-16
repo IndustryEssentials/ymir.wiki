@@ -1,3 +1,5 @@
+English| [简体中文](https://github.com/IndustryEssentials/ymir/wiki/%E6%93%8D%E4%BD%9C%E8%AF%B4%E6%98%8E) 
+
 All the following commands are preceded by $ (which is also the Linux prompt under normal user), and $ does not need to be entered together when actually entering commands to the console.
 
 ## 1 Preparing external data
