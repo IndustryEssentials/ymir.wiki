@@ -1,3 +1,5 @@
+English| [简体中文](https://github.com/IndustryEssentials/ymir/wiki/CMD-usage-instructions) 
+
 1. Introduction to a dataset
 
 The dataset consists of metadata and media files, and the metadata has the following characteristics:
