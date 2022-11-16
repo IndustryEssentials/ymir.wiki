@@ -2,8 +2,7 @@
 
 English| [简体中文](https://github.com/IndustryEssentials/ymir/wiki/%E6%93%8D%E4%BD%9C%E8%AF%B4%E6%98%8E) 
 
-Hi, welcome to the YMIR model production platform, which promote algorithm technology progress by provides end-to-end algorithm development tools for algorithm developers and one-stop services around data processing, model training and other requirements required in the AI development process. Currently, YMIR system supports target detection class model training, which is mainly used to detect the position and category of each object in the diagram. It is suitable for scenarios where there are multiple subjects in the diagram to be identified, or the location and number of subjects to be identified.
-
+Hi, welcome to the YMIR model production platform, which promote algorithm technology progress by provides end-to-end algorithm development tools for algorithm developers and one-stop services around data processing, model training and other requirements required in the AI development process. Currently, YMIR system supports target detection class model training, which is mainly used to detect the position and category of each object in the diagram. It is suitable for scenarios where there are multiple subjects in the diagram to be identified, or the location and number of subjects to be identified.If you need video guide, please click to view [YMIR Operation Video](https://www.bilibili.com/video/BV1zd4y1F7Q7/?p=2&share_source=copy_web&vd_source=7d22570f189be398e4b573c51ee6b2da)
 
 # Specialized Nouns
 
@@ -31,7 +30,7 @@ Hi, welcome to the YMIR model production platform, which promote algorithm techn
 
 The usage flow of YMIR system is generally divided into two categories, one is the meta-operation of the system, including data management, processing, analysis, labeling, and model training, diagnosis, deployment and other functions, the whole process is visualized and easy to operate. Other one is the iterative process provided by the system, which breaks down the key steps in model training and helps users fill in the data to support them in optimizing the model and obtaining the final training results. To learn more about iteration-related operations, please jump to [[#Model iteration]].
 
-We will talk about each step in detail next, and if you have any other questions, please email us at contact.viesc@gmail.com. If you need video guide, please click to view [YMIR Operation Video](https://www.bilibili.com/video/BV1zd4y1F7Q7/?p=2&share_source=copy_web&vd_source=7d22570f189be398e4b573c51ee6b2da)
+We will talk about each step in detail next, and if you have any other questions, please email us at contact.viesc@gmail.com. 
 
 ## Create Projects
 
