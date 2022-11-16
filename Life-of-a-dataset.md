@@ -1,4 +1,4 @@
-English| [简体中文](https://github.com/IndustryEssentials/ymir/wiki/CMD-usage-instructions) 
+English| [简体中文](https://github.com/IndustryEssentials/ymir/wiki/%E6%95%B0%E6%8D%AE%E9%9B%86%E6%B5%81%E8%BD%AC%E8%BF%87%E7%A8%8B) 
 
 1. Introduction to a dataset
 
