@@ -7,7 +7,7 @@ Current deploy script ymir.sh only supports Linux platform. For developers that 
 3. modify docker-compose.yml
 
 ### Build YMIR docker image
-1. Add gcc to ymir/Dockerfile.backend, as the base docker image does not include gcc environment, which are required for some python perquisites.
+1. Add `gcc` to ymir/Dockerfile.backend, as the base docker image does not include gcc environment, which are required for some python perquisites.
 
 2. Build backend: 
 
