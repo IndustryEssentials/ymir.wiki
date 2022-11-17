@@ -1,5 +1,7 @@
 ## Deploy YMIR on MacOS platform (Apple M1 chip)
 
+### Last updated: 11/17/2022, revised for Release 2.0.0
+
 Current deploy script ymir.sh only supports Linux platform. For developers that hopes to try YMIR on their own MacOS machines, there are some customized steps:
 
 1. build YMIR backend/web docker image
