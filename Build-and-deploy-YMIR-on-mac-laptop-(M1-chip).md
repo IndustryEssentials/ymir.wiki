@@ -11,11 +11,11 @@ Current deploy script ymir.sh only supports Linux platform. For developers that 
 
 2. Build backend: 
 
-`docker image docker build -t industryessentials/ymir-backend --build-arg PIP_SOURCE=https://pypi.mirrors.ustc.edu.cn/simple --build-arg SERVER_MODE='dev' -f Dockerfile.backend `
+`docker build -t industryessentials/ymir-backend:release-2.0.0 --build-arg PIP_SOURCE=https://pypi.mirrors.ustc.edu.cn/simple --build-arg GO_SOURCE='https://mirrors.aliyun.com/goproxy/,direct' -f Dockerfile.backend .`
 
 3. Build web docker image:
 
-`docker build -t industryessentials/ymir-web --build-arg NPM_REGISTRY='https://registry.npm.taobao.org' .`
+`docker build -t industryessentials/ymir-web:release-2.0.0 --build-arg NPM_REGISTRY='https://registry.npm.taobao.org' .`
 
 ### Manually start docker-compose
 1. modify .env file
@@ -24,7 +24,7 @@ Current deploy script ymir.sh only supports Linux platform. For developers that 
 
 2. modify docker-compose.yml
 
-`Remove clickhouse section in docker-compose.yml, as well as the clickhouse depends_on in backend section`
+use `volnet/tensorflow-tensorboard` to replace `tensorflow/tensorflow:2.9.1`
 
 ### Optional: start label tool
 1. label-studio supports MacOS, so no change is needed.
